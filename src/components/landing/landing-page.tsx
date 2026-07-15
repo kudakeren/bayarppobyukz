@@ -92,7 +92,7 @@ export function LandingPage() {
         <div className="mx-auto grid max-w-7xl gap-8 px-4 py-14 lg:grid-cols-[minmax(0,1fr)_520px] lg:items-center">
           <div className="relative min-h-[360px] overflow-hidden rounded-[28px] p-8 sm:p-10">
             <img
-              src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=85"
+              src="https://images.unsplash.com/photo-1556741533-6e6a62bd8b49?auto=format&fit=crop&w=1200&q=85"
               alt="Transaksi pembayaran digital"
               className="absolute inset-0 h-full w-full object-cover"
             />
@@ -190,7 +190,7 @@ export function LandingPage() {
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 lg:grid-cols-[minmax(0,1fr)_560px] lg:items-center">
           <div className="relative min-h-[320px] rounded-2xl bg-[#dedbfb]">
             <img
-              src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=1100&q=85"
+              src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&w=1100&q=85"
               alt="Dashboard transaksi reseller"
               className="absolute inset-0 h-full w-full rounded-2xl object-cover"
             />
