@@ -58,21 +58,21 @@ const promos = [
     desc: "PLN, PDAM, BPJS, dan internet rumah makin hemat dengan cashback sampai 20%.",
     href: "/login",
     icon: ReceiptText,
-    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80"
+    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80"
   },
   {
     title: "Top up e-wallet instan",
     desc: "GoPay, OVO, DANA, dan ShopeePay diproses cepat kilat tanpa biaya admin tambahan.",
     href: "/dashboard/ewallet",
     icon: WalletCards,
-    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=80"
+    image: "https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=900&q=80"
   },
   {
     title: "Bayar utilitas lebih ringkas",
     desc: "Token PLN, tagihan PLN, BPJS, PDAM, internet rumah, dan finance tersedia dalam satu halaman.",
     href: "/dashboard/services",
     icon: Bolt,
-    image: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=900&q=80"
+    image: "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80"
   }
 ];
 
@@ -92,7 +92,7 @@ export function LandingPage() {
         <div className="mx-auto grid max-w-7xl gap-8 px-4 py-14 lg:grid-cols-[minmax(0,1fr)_520px] lg:items-center">
           <div className="relative min-h-[360px] overflow-hidden rounded-[28px] p-8 sm:p-10">
             <img
-              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85"
+              src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=85"
               alt="Transaksi pembayaran digital"
               className="absolute inset-0 h-full w-full object-cover"
             />
@@ -190,7 +190,7 @@ export function LandingPage() {
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 lg:grid-cols-[minmax(0,1fr)_560px] lg:items-center">
           <div className="relative min-h-[320px] rounded-2xl bg-[#dedbfb]">
             <img
-              src="https://images.unsplash.com/photo-1556742031-c6961e8560b0?auto=format&fit=crop&w=1100&q=85"
+              src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=1100&q=85"
               alt="Dashboard transaksi reseller"
               className="absolute inset-0 h-full w-full rounded-2xl object-cover"
             />
